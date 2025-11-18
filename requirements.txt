@@ -1,0 +1,26 @@
+# Python 3.9 should be installed separately via pyenv, conda, or system package manager
+
+# Core scientific computing
+numpy
+pandas
+
+# Machine learning
+tensorflow>=2.8
+keras>=2.8
+scikit-learn
+
+# Metabolic modeling
+cobra
+
+# Visualization
+matplotlib
+seaborn
+
+# Design of experiments
+pydoe2
+
+# Jupyter support
+ipykernel
+
+# TensorFlow utilities
+silence-tensorflow
